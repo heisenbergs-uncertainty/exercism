@@ -1,0 +1,16 @@
+# Nix
+.direnv/
+.envrc
+result
+result-*
+flake.lock
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
